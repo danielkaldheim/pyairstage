@@ -223,7 +223,7 @@ class AirstageAC:
 
     def get_num_vertical_positions(self) -> int:
         """We have observed this being 4, 6, and 8"""
-        return int(self._get_device_parameter(ACParameter.VERTICAL_SWING_POSITIONS))
+        return self._get_device_parameter(ACParameter.VERTICAL_SWING_POSITIONS) or 4
 
     def get_vertical_swing(self) -> bool | None:
         return self._get_boolean(ACParameter.VERTICAL_SWING)
