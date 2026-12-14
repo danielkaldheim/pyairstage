@@ -1,3 +1,13 @@
+# [4.1.0](https://github.com/danielkaldheim/pyairstage/compare/v4.0.3...v4.1.0) (2026-12-14)
+
+### Bug Fixes
+
+* **swing:** adjusting casting for devices which do not report number of swing options ([4955288](https://github.com/danielkaldheim/pyairstage/commit/4955288731f7b9849d4acc7675325e1ef4499ceb))
+
+### Features
+
+* **paramters:** exposing customizable list of parameters to fetch ([b8cfd93](https://github.com/danielkaldheim/pyairstage/commit/b8cfd93ea816589018e5eb1cf59f55f07baea64f))
+
 ## [4.0.3](https://github.com/danielkaldheim/pyairstage/compare/v4.0.2...v4.0.3) (2026-11-06)
 
 
