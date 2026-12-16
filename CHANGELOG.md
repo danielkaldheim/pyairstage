@@ -1,3 +1,9 @@
+## [4.1.1](https://github.com/danielkaldheim/pyairstage/compare/v4.1.0...v4.1.1) (2026-12-16)
+
+### Bug Fixes
+
+* **temperature error:** set_target_temperature can also fail if in off mode, report the actual state ([a45f53b](https://github.com/danielkaldheim/pyairstage/commit/a45f53b607afdd3016726b93cbff0556b78b55c8))
+
 # [4.1.0](https://github.com/danielkaldheim/pyairstage/compare/v4.0.3...v4.1.0) (2026-12-14)
 
 ### Bug Fixes
