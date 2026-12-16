@@ -188,7 +188,7 @@ class AirstageAC:
         max_temp = self.get_maximum_temperature()
         if min_temp is None or max_temp is None:
             raise AirstageACError(
-                f"Invalid targetTemperature: {target_temperature}. targetTemperature cannot be set in FAN mode"
+                f"Invalid targetTemperature: {target_temperature}. targetTemperature cannot be set in {self.get_operating_mode()} mode"
             )
 
         if target_temperature < min_temp or target_temperature > max_temp:
